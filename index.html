@@ -2,6 +2,7 @@
 <html>
     <head>
         <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>HTML e CSS</title>
         <link rel="stylesheet" href="estilos/style.css" type="text/css" media="all" />        
         <script src="https://kit.fontawesome.com/686acfef40.js" crossorigin="anonymous"></script>
@@ -10,7 +11,7 @@
     <body>
         <header>
             <h1>HTML e CSS Curso em Vídeo</h1>
-            <menu>
+            <nav>
                 
                     <ul>
                     <li><a href="#sobre">Sobre</a></li>
@@ -18,9 +19,9 @@
                     <li><a href="#inscricao">Inscrição</a></li>
                     <li><a href="#contato">Contato</a></li>
                     </ul>
-                    
+            </nav>     
                 
-            </menu>
+            
         </header>
         <main>
             <section id="sobre">
@@ -43,12 +44,12 @@
                     <div id="img1">
 
                     </div>
-                    <div id="descricao">
+                    <div class="descricao">
                         <h3><span class="html">HTML</span>: A estrutura</h3>
                         <p>
                             Aprenda a montar a base de uma página com títulos, parágrafos, links, imagens, listas e formulários.
                         </p>
-                        <div class="iconhtml">
+                        <div class="icon">
                             <i class="fa-brands fa-html5 fa-2xl" style="color: rgb(254, 98, 8);"></i>
                         </div>
                     </div>
@@ -57,11 +58,11 @@
                     <div id="img2">
 
                     </div>
-                    <div id="descricao">
+                    <div class="descricao">
                         <h3><span class="css">CSS</span>: O visual</h3>
                         <p>Dê vida ao site com cores, fontes, fundos, espaçamentos e um layout organizado.</p>
                     </div>
-                    <div class="iconcss">
+                    <div class="icon">
                         <i class="fa-brands fa-css3-alt fa-2xl" style="color: rgb(5, 37, 204);"></i>
                     </div>
                 </section>
@@ -69,13 +70,13 @@
                     <div id="img3">
 
                     </div>
-                    <div id="descricao">
+                    <div class="descricao">
                         <h3>Prática e Publicação:</h3>
                         <p>
                             Fixe o conteúdo com exercícios, desafios e projetos, e veja como colocar o seu site no ar.
                         </p>
                     </div>
-                    <div class="icongit">
+                    <div class="icon">
                         <i class="fa-brands fa-github fa-2xl" style="color: rgb(0, 0, 0);"></i>
                     </div>
                 </section>
@@ -91,12 +92,12 @@
                     <br/>
                     <label for="inivel">Qual seu nível em programação?</label>
                     <select name="nivel" id="inivel">
-                        <option value="">Nunca Progamei</option>
-                        <option value="">Já tive contato</option>
-                        <option value="">Sou um pouco avançado</option>
+                        <option value="iniciante">Nunca Programei</option>
+                        <option value="intermediario">Já tive contato</option>
+                        <option value="avancado">Sou um pouco avançado</option>
                     </select>
                     <br/>
-                    <label for="iaprender">Oque você mais quer aprender?(opcional)</label><br/>
+                    <label for="iaprender">O que você mais quer aprender?(opcional)</label><br/>
                     <textarea name="aprender" id="iaprender" rows="8" cols="40"></textarea>
                     <br/>
                     
@@ -108,7 +109,7 @@
             </section>
 
         </main>
-        <footer>
+        <footer id="contato">
             <p>Site feito por <a href="https://github.com/ce5600136-oss">Carlos Eduardo</a></p>
             <p>site criado em fins educacionais e práticos, o formulário não armazena dados</p>
         </footer>
